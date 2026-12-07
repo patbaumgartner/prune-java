@@ -33,10 +33,10 @@
     -->
     <checkstyle.version>14.5.0</checkstyle.version>
     <errorprone.version>2.53.0</errorprone.version>
-    <exec-maven-plugin.version>3.7.0</exec-maven-plugin.version>
+    <exec-maven-plugin.version>3.8.0</exec-maven-plugin.version>
     <extra-enforcer-rules.version>1.13.0</extra-enforcer-rules.version>
     <findsecbugs.version>1.14.0</findsecbugs.version>
-    <flatten-maven-plugin.version>1.10.0</flatten-maven-plugin.version>
+    <flatten-maven-plugin.version>1.10.1</flatten-maven-plugin.version>
     <forbiddenapis.version>3.11</forbiddenapis.version>
     <!--
       lsp4j declares gson as an open range, which would make every prune-lsp build resolve whatever
