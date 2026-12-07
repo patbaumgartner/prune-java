@@ -31,7 +31,7 @@
       once. Only the Gradle-only plugins are pinned elsewhere, in
       prune-gradle-plugin/gradle.properties.
     -->
-    <checkstyle.version>14.4.0</checkstyle.version>
+    <checkstyle.version>14.5.0</checkstyle.version>
     <errorprone.version>2.53.0</errorprone.version>
     <exec-maven-plugin.version>3.7.0</exec-maven-plugin.version>
     <extra-enforcer-rules.version>1.13.0</extra-enforcer-rules.version>
